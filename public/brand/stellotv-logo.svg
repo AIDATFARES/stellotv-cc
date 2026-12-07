@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="64" viewBox="0 0 228 64">
+  <g>
+  <rect width="64" height="64" rx="12" fill="#ff8a3d"/>
+  <path d="M24 17l23 15-23 15z" fill="#12161d"/>
+  <path d="M49 8l2.2 5.8L57 16l-5.8 2.2L49 24l-2.2-5.8L41 16l5.8-2.2z" fill="#8cc8ff"/></g>
+  <text x="76" y="43" font-family="Urbanist, Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#eef1f6">Stello</text>
+  <rect x="172" y="18" width="46" height="30" rx="6" fill="#ff8a3d"/>
+  <text x="195" y="40" text-anchor="middle" font-family="Urbanist, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#12161d">TV</text>
+</svg>

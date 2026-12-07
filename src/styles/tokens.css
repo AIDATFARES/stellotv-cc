@@ -1,0 +1,54 @@
+/* StelloTV design tokens: calm graphite-blue, solid tangerine accent with soft sky, 6-10px corners */
+:root {
+  --bg: #12161d;
+  --bg-2: #171c25;
+  --bg-3: #1d232d;
+  --panel: #1c222c;
+  --panel-2: #232a36;
+  --surface: rgba(20, 32, 47, 0.6);
+  --surface-2: rgba(27, 42, 61, 0.65);
+  --border: rgba(205, 212, 225, 0.12);
+  --border-strong: rgba(205, 212, 225, 0.24);
+
+  --text: #eef3fa;
+  --text-2: #c9d5e4;
+  --muted: #9fb0c4;
+
+  --c1: #ff8a3d;        
+  --c1-deep: #a34a00;
+  --c2: #8cc8ff;        
+  --c3: #d4e8ff;        /* warm light */
+  --c3-soft: #e4f1ff;
+  --ink: #12161d;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --danger: #ff9b9b;
+  --warn: #fbbf24;
+
+  --grad: #ff8a3d;
+  --grad-warm: #ff8a3d;
+  --grad-text: linear-gradient(#ffb98a, #ffb98a);
+  --shadow: 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --glow: none;
+  --lift: 0 12px 28px -18px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 5px;
+  --r: 6px;
+  --r-lg: 10px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.65s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}
